@@ -135,7 +135,7 @@ This dataset contains fully cleaned, deduplicated, enriched metadata for thousan
 
 - Haoxuan Wu – hxwu@seas.upenn.edu
 - Anant Aggarwal – anant24@seas.upenn.edu
-- Gina Kim – kimgina@seas.upenn.edu
+- Jina Kim – kimgina@seas.upenn.edu
 - Jiayang Li – reggieli@seas.upenn.edu
 - Yesol Kim – yesolkim@seas.upenn.edu
 - Bliss Zheng – blissz@seas.upenn.edu
@@ -157,6 +157,3 @@ If you use this dashboard or dataset for research or coursework, please cite:
 - Crossref & OpenAlex APIs  
 - University of Pennsylvania - CIT 5900 Spring 2025
 
----
-## Connect with the Creator
-Dashboard Created by Anant Aggarwal, Haoxuan Wu, Gina Kim
